@@ -40,8 +40,9 @@ overrides:
   # it to the newest release instead of the one matching react-native.
   '@react-native/metro-config': 0.86.3
   # @expo/cli pins node-forge@1.4.0 (RSA signature forgery; 1.4.3 also fixes
-  # TLS client crashes, header-trimming ReDoS and Ed25519 small-order keys).
-  node-forge: ^1.4.3
+  # TLS client crashes, header-trimming ReDoS and Ed25519 small-order keys;
+  # 1.4.4 reads multi-prime RSA keys correctly).
+  node-forge: ^1.4.4
   # @expo/cli@57.0.32 pins zod@3 (memory exhaustion on large arrays). The CLI
   # only builds simple dev tools schemas, which zod 4 still supports.
   '@expo/cli>zod': ^4.6.6
@@ -53,7 +54,7 @@ overrides:
   # glob@13 (AbortSignal timeout bypass), whose minimatch@10 can also be slowed
   # by crafted patterns. glob 14 keeps the glob/globSync API they use and
   # brings minimatch 11.
-  'glob@>=9 <14.0.2': ^14.0.3
+  'glob@>=9 <14.0.6': ^14.0.6
   # @expo/fingerprint@0.20.14 asks for minimatch@10 (crafted patterns can slow
   # matching). It only builds Minimatch objects and calls match(), which 11 keeps.
-  '@expo/fingerprint>minimatch': ^11.0.3
+  '@expo/fingerprint>minimatch': ^11.0.8
