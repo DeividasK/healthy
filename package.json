@@ -2,7 +2,7 @@
   "name": "healthy",
   "main": "expo-router/entry",
   "version": "2026.10.3",
-  "packageManager": "pnpm@12.8.2",
+  "packageManager": "pnpm@12.31.0",
   "devEngines": {
     "runtime": {
       "name": "node",
@@ -42,7 +42,7 @@
     "expo-web-browser": "~57.0.3",
     "fflate": "^0.8.4",
     "i18next": "^26.7.2",
-    "lucide-react-native": "^1.94.0",
+    "lucide-react-native": "^1.96.0",
     "nativewind": "^4.2.7",
     "react": "19.2.3",
     "react-dom": "19.2.3",
